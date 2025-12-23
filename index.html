@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Qidwais</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    
+    <link href="assets/img/SLogo.jpeg" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Quicksand:wght@300;400;500;600;700&family=Domine:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <!-- =======================================================
+    * Template Name: Laura
+    * Template URL: https://bootstrapmade.com/laura-free-creative-bootstrap-theme/
+    * Updated: Aug 07 2024 with Bootstrap v5.3.3
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+</head>
+
+<body class="index-page">
+
+
+    <style>
+        .portfolio-card {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+            .portfolio-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            }
+
+        .portfolio-img-wrapper {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+        }
+
+            .portfolio-img-wrapper img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s ease;
+            }
+
+        .portfolio-card:hover .portfolio-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-hover-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+        }
+
+        .portfolio-card:hover .portfolio-hover-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-hover-content {
+            color: white;
+            transform: translateY(20px);
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+
+        .portfolio-card:hover .portfolio-hover-content {
+            transform: translateY(0);
+        }
+
+        .portfolio-hover-content h4 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: white;
+        }
+
+        .portfolio-hover-content p {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            opacity: 0.9;
+            line-height: 1.4;
+        }
+
+        .hover-action {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease 0.1s;
+        }
+
+        .portfolio-card:hover .hover-action {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hover-action .btn {
+            font-size: 0.85rem;
+            padding: 5px 15px;
+            background: rgba(255, 255, 255, 0.95);
+            border: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+            .hover-action .btn:hover {
+                background: white;
+                color: #000;
+            }
+
+        /* Ensure portfolio items have consistent height */
+        .portfolio-item {
+            display: flex;
+        }
+
+            .portfolio-item > div {
+                width: 100%;
+            }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .portfolio-img-wrapper {
+                height: 200px;
+            }
+
+            .portfolio-hover-overlay {
+                padding: 15px;
+            }
+
+            .portfolio-hover-content h4 {
+                font-size: 1.1rem;
+            }
+
+            .portfolio-hover-content p {
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+    <header id="header" class="header d-flex align-items-center fixed-top">
+        <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+            <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+                <!-- Uncomment the line below if you also wish to use an image logo -->
+
+                <h1 class="sitename">Qidwais</h1>
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#team">Team</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <div class="header-social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="main">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero section dark-background">
+
+
+            <div class="container text-center" data-aos="fade-up" data-aos-delay="100">
+                <h2>Qidwais</h2>
+                <p>we help you make money online</p>
+                <a href="#about" class="btn-scroll" title="Scroll Down"><i class="bi bi-chevron-down"></i></a>
+            </div>
+
+        </section><!-- /Hero Section -->
+        <!-- About Section -->
+        <section id="about" class="about section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <span class="description-title">About me</span>
+                <h2>About Us</h2>
+                <h2>We are not creative!</h2>
+            </div><!-- End Section Title -->
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="row gy-4 justify-content-center">
+
+                    <div class="col-lg-8 content">
+
+                        <p class="fst-italic py-3">
+                            Copywritters who discovered thier love for selling while building ecommerce websites. Our main philosphy of working is not to write
+                            creative copy that only is benefecial to us, rather write research driven sales copy that allows you to increase your convesion rates and help you make money.
+
+                        </p>
+                        <center>
+                            <h2>
+                                If you are a ecommerce business owner looking to expand horizon <br /> SASS devloper looking for someone to sell your app <br />
+                                or have some unique product to sell and looking for a way to go online
+                            </h2><br />
+                            <h1> Let's connect</h1>
+                            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScpOQdL_ZjSldQAZIPSLW_vs9R4NmjNI2lk0ph1sx-ugVq2pA/viewform?embedded=true" width="640" height="400" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
+
+
+                        </center>
+                    </div>
+
+                </div>
+            </div>
+
+            </div>
+
+        </section><!-- /About Section -->
+        <!-- Services Section -->
+        <section id="services" class="services section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <span class="description-title">My Services</span>
+                <h2>Services we provide</h2>
+            </div><!-- End Section Title -->
+
+            <div class="container">
+
+                <div class="row gy-4">
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-activity icon"></i></div>
+                            <h4><a href="" class="stretched-link">Email Marketing</a></h4>
+                            <p>Drive in sales from your active email list, if it's not active we will have to work together to make it active and start selling using it</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-bounding-box-circles icon"></i></div>
+                            <h4><a href="" class="stretched-link">Landing page copy</a></h4>
+                            <p>Got a website with Lorem ispum? we will help you make it attractive to your customers. Don't have a website? we will help you get one and take your business online</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-calendar4-week icon"></i></div>
+                            <h4><a href="" class="stretched-link">Sales Funnel</a></h4>
+                            <p>Have online presence, everything seems perfect, but still no growth? Don't worry we will help you design sales funnel that will allow you to win in digital space</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-broadcast icon"></i></div>
+                            <h4><a href="" class="stretched-link">Digital Marketing</a></h4>
+                            <p>Got everything working? need to expand horizons? we will provide digital marketing service to open new markets for your brand, tailoring custom messaging that would work in the particular space or market.</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                </div>
+
+            </div>
+
+        </section><!-- /Services Section -->
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Portfolio</h2>
+                <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+            </div><!-- End Section Title -->
+
+            <div class="container">
+                <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
+
+                    <!-- Portfolio Item 1 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item">
+                        <div class="portfolio-card" data-bs-toggle="modal" data-bs-target="#portfolioModal1">
+                            <div class="portfolio-img-wrapper">
+                                <img src="assets/img/portfolio/app-1.jpg" class="img-fluid" alt="App 1">
+                            </div>
+                            <div class="portfolio-hover-overlay">
+                                <div class="portfolio-hover-content">
+                                    <h4>App 1</h4>
+                                    <p>A mobile application designed to streamline workflows with modern UI and real-time sync capabilities.</p>
+                                    <div class="hover-action">
+                                        <span class="btn btn-light btn-sm">View Details <i class="bi bi-arrow-right ms-1"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- End Portfolio Item -->
+                    <!-- Portfolio Item 2 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item">
+                        <div class="portfolio-card" data-bs-toggle="modal" data-bs-target="#portfolioModal2">
+                            <div class="portfolio-img-wrapper">
+                                <img src="assets/img/portfolio/product-1.jpg" class="img-fluid" alt="Product 1">
+                            </div>
+                            <div class="portfolio-hover-overlay">
+                                <div class="portfolio-hover-content">
+                                    <h4>Product 1</h4>
+                                    <p>E-commerce design solution increasing conversion rates by 35% with optimized user experience.</p>
+                                    <div class="hover-action">
+                                        <span class="btn btn-light btn-sm">View Details <i class="bi bi-arrow-right ms-1"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- End Portfolio Item -->
+                    <!-- Portfolio Item 3 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item">
+                        <div class="portfolio-card" data-bs-toggle="modal" data-bs-target="#portfolioModal3">
+                            <div class="portfolio-img-wrapper">
+                                <img src="assets/img/portfolio/branding-3.jpg" class="img-fluid" alt="Branding 1">
+                            </div>
+                            <div class="portfolio-hover-overlay">
+                                <div class="portfolio-hover-content">
+                                    <h4>Branding 1</h4>
+                                    <p>Complete corporate identity package with logo, style guide, and brand strategy for tech startup.</p>
+                                    <div class="hover-action">
+                                        <span class="btn btn-light btn-sm">View Details <i class="bi bi-arrow-right ms-1"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- End Portfolio Item -->
+
+                </div><!-- End Portfolio Container -->
+                <!-- Portfolio Modals -->
+                <!-- Modal 1 -->
+                <div class="modal fade" id="portfolioModal1" tabindex="-1" aria-labelledby="portfolioModalLabel1" aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="portfolioModalLabel1">App 1 - Project Details</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <img src="assets/img/portfolio/app-1.jpg" class="img-fluid rounded" alt="App 1 Full View">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h4>App 1 Project</h4>
+                                        <p class="text-muted"><em>Mobile Application</em></p>
+                                        <p>This is a comprehensive mobile application designed to streamline user workflows and enhance productivity. The app features a modern interface with intuitive navigation.</p>
+                                        <h5>Key Features:</h5>
+                                        <ul>
+                                            <li>User-friendly interface with dark/light mode</li>
+                                            <li>Real-time data synchronization</li>
+                                            <li>Offline functionality</li>
+                                            <li>Secure authentication system</li>
+                                            <li>Push notifications</li>
+                                        </ul>
+                                        <h5>Technologies Used:</h5>
+                                        <span class="badge bg-primary me-1">React Native</span>
+                                        <span class="badge bg-success me-1">Node.js</span>
+                                        <span class="badge bg-info me-1">MongoDB</span>
+                                        <div class="mt-3">
+                                            <h5>Project Duration:</h5>
+                                            <p>3 months (January - March 2023)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <a href="portfolio-details.html" class="btn btn-primary">View Full Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal 2 -->
+                <div class="modal fade" id="portfolioModal2" tabindex="-1" aria-labelledby="portfolioModalLabel2" aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="portfolioModalLabel2">Product 1 - Project Details</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="row">
+                                    <div class="col-md-5">
+                                        <img src="assets/img/portfolio/product-1.jpg" class="img-fluid rounded" alt="Product 1 Full View">
+                                    </div>
+                                    <div class="col-md-7">
+                                        <h4>Product 1 Launch</h4>
+                                        <p class="text-muted"><em>E-commerce Product Design</em></p>
+                                        <p>A comprehensive product design solution for modern e-commerce platforms. This project focused on creating a seamless shopping experience across multiple devices.</p>
+                                        <h5>Project Highlights:</h5>
+                                        <ul>
+                                            <li>Responsive design for all screen sizes</li>
+                                            <li>Optimized checkout process</li>
+                                            <li>Product recommendation engine</li>
+                                            <li>Inventory management system</li>
+                                            <li>Customer review integration</li>
+                                        </ul>
+                                        <h5>Results Achieved:</h5>
+                                        <p>Increased conversion rate by 35% and reduced cart abandonment by 25% through improved user experience and streamlined processes.</p>
+                                        <div class="mt-3">
+                                            <h5>Client Testimonial:</h5>
+                                            <blockquote class="blockquote">
+                                                <p class="mb-0">"This product design revolutionized our online sales and customer satisfaction metrics significantly improved."</p>
+                                                <footer class="blockquote-footer mt-1">Client CEO</footer>
+                                            </blockquote>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <a href="portfolio-details.html" class="btn btn-primary">View Full Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal 3 -->
+                <div class="modal fade" id="portfolioModal3" tabindex="-1" aria-labelledby="portfolioModalLabel3" aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="portfolioModalLabel3">Branding 1 - Project Details</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <img src="assets/img/portfolio/branding-3.jpg" class="img-fluid rounded" alt="Branding 1 Full View">
+                                        <div class="mt-3">
+                                            <h6>Brand Colors:</h6>
+                                            <div class="d-flex mt-2">
+                                                <div class="color-box me-2" style="width: 30px; height: 30px; background-color: #2c3e50; border-radius: 4px;"></div>
+                                                <div class="color-box me-2" style="width: 30px; height: 30px; background-color: #e74c3c; border-radius: 4px;"></div>
+                                                <div class="color-box" style="width: 30px; height: 30px; background-color: #ecf0f1; border-radius: 4px;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-8">
+                                        <h4>Branding 1 - Corporate Identity</h4>
+                                        <p class="text-muted"><em>Complete Brand Strategy & Design</em></p>
+                                        <p>A comprehensive branding project that established a strong visual identity and brand voice for a tech startup. The project encompassed logo design, color palette, typography, and brand guidelines.</p>
+
+                                        <h5>Brand Strategy Elements:</h5>
+                                        <div class="row mt-3">
+                                            <div class="col-6">
+                                                <h6>Logo Design</h6>
+                                                <p>Modern, scalable logo with multiple variations for different applications.</p>
+                                            </div>
+                                            <div class="col-6">
+                                                <h6>Typography</h6>
+                                                <p>Selected Montserrat for headings and Open Sans for body text for optimal readability.</p>
+                                            </div>
+                                        </div>
+                                        <div class="row mt-2">
+                                            <div class="col-6">
+                                                <h6>Brand Voice</h6>
+                                                <p>Established a professional yet approachable tone for all communications.</p>
+                                            </div>
+                                            <div class="col-6">
+                                                <h6>Visual Assets</h6>
+                                                <p>Created custom illustrations and photography guidelines.</p>
+                                            </div>
+                                        </div>
+
+                                        <h5 class="mt-4">Deliverables:</h5>
+                                        <div class="d-flex flex-wrap gap-2">
+                                            <span class="badge bg-light text-dark">Logo Package</span>
+                                            <span class="badge bg-light text-dark">Style Guide</span>
+                                            <span class="badge bg-light text-dark">Brand Guidelines</span>
+                                            <span class="badge bg-light text-dark">Social Media Kit</span>
+                                            <span class="badge bg-light text-dark">Stationery Design</span>
+                                            <span class="badge bg-light text-dark">Marketing Templates</span>
+                                        </div>
+
+                                        <div class="mt-4">
+                                            <h5>Timeline:</h5>
+                                            <p>6-week comprehensive branding project completed in Q2 2023</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <a href="portfolio-details.html" class="btn btn-primary">View Brand Guidelines</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section><!-- /Portfolio Section -->
+        </div>
+
+        </section><!-- /Portfolio Section -->
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section dark-background">
+
+            <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="">
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="swiper init-swiper">
+                    <script type="application/json" class="swiper-config">
+                        {
+                          "loop": true,
+                          "speed": 600,
+                          "autoplay": {
+                            "delay": 5000
+                          },
+                          "slidesPerView": "auto",
+                          "pagination": {
+                            "el": ".swiper-pagination",
+                            "type": "bullets",
+                            "clickable": true
+                          }
+                        }
+                    </script>
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                                <h3>Saul Goodman</h3>
+                                <h4>Ceo &amp; Founder</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div><!-- End testimonial item -->
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                                <h3>Sara Wilsson</h3>
+                                <h4>Designer</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div><!-- End testimonial item -->
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                                <h3>Jena Karlis</h3>
+                                <h4>Store Owner</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div><!-- End testimonial item -->
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                                <h3>Matt Brandon</h3>
+                                <h4>Freelancer</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div><!-- End testimonial item -->
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                                <h3>John Larson</h3>
+                                <h4>Entrepreneur</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div><!-- End testimonial item -->
+
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+            </div>
+
+        </section><!-- /Testimonials Section -->
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <span class="description-title">Pricing</span>
+                <h2>Pricing</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div><!-- End Section Title -->
+
+            <div class="container">
+
+                <div class="row gy-4">
+
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pricing-item">
+                            <h3>Free</h3>
+                            <h4><sup>$</sup>0<span> / month</span></h4>
+                            <ul>
+                                <li>Aida dere</li>
+                                <li>Nec feugiat nisl</li>
+                                <li>Nulla at volutpat dola</li>
+                                <li class="na">Pharetra massa</li>
+                                <li class="na">Massa ultricies mi</li>
+                            </ul>
+                            <div class="btn-wrap">
+                                <a href="#" class="btn-buy">Buy Now</a>
+                            </div>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pricing-item recommended">
+                            <span class="recommended-badge">Recommended</span>
+                            <h3>Business</h3>
+                            <h4><sup>$</sup>19<span> / month</span></h4>
+                            <ul>
+                                <li>Aida dere</li>
+                                <li>Nec feugiat nisl</li>
+                                <li>Nulla at volutpat dola</li>
+                                <li>Pharetra massa</li>
+                                <li class="na">Massa ultricies mi</li>
+                            </ul>
+                            <div class="btn-wrap">
+                                <a href="#" class="btn-buy">Buy Now</a>
+                            </div>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pricing-item">
+                            <h3>Developer</h3>
+                            <h4><sup>$</sup>29<span> / month</span></h4>
+                            <ul>
+                                <li>Aida dere</li>
+                                <li>Nec feugiat nisl</li>
+                                <li>Nulla at volutpat dola</li>
+                                <li>Pharetra massa</li>
+                                <li>Massa ultricies mi</li>
+                            </ul>
+                            <div class="btn-wrap">
+                                <a href="#" class="btn-buy">Buy Now</a>
+                            </div>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                </div>
+
+            </div>
+
+        </section><!-- /Pricing Section -->
+        <!-- Pricing 2 Section -->
+        <section id="pricing-2" class="pricing-2 section">
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="row gy-4 gx-lg-5">
+
+                    <div class="col-lg-6">
+                        <div class="pricing-item d-flex justify-content-between">
+                            <h3>Portrait Photography</h3>
+                            <h4>$160.00</h4>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                    <div class="col-lg-6">
+                        <div class="pricing-item d-flex justify-content-between">
+                            <h3>Fashion Photography</h3>
+                            <h4>$300.00</h4>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                    <div class="col-lg-6">
+                        <div class="pricing-item d-flex justify-content-between">
+                            <h3>Sports Photography</h3>
+                            <h4>$200.00</h4>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                    <div class="col-lg-6">
+                        <div class="pricing-item d-flex justify-content-between">
+                            <h3>Still Life Photography</h3>
+                            <h4>$120.00</h4>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                    <div class="col-lg-6">
+                        <div class="pricing-item d-flex justify-content-between">
+                            <h3>Wedding Photography</h3>
+                            <h4>$500.00</h4>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                    <div class="col-lg-6">
+                        <div class="pricing-item d-flex justify-content-between">
+                            <h3>Photojournalism</h3>
+                            <h4>$200.00</h4>
+                        </div>
+                    </div><!-- End Pricing Item -->
+
+                </div>
+
+            </div>
+
+        </section><!-- /Pricing 2 Section -->
+        <!-- Team Section -->
+        <section id="team" class="team section">
+            <div class="container">
+                <!-- Section Title -->
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Our Team</h2>
+                    <p>Meet us dedicated siblings</p>
+                </div><!-- End Section Title -->
+
+                <div class="row align-items-center">
+                    <!-- Person 1 - Left Side -->
+                    <div class="col-lg-4" data-aos="fade-right" data-aos-delay="100">
+                        <div class="team-person left-person text-center">
+                            <div class="team-img mb-4">
+                                <img src="assets/img/fnk.png" class="img-fluid team-image-cutout" alt="Sarah Johnson">
+                            </div>
+                            <div class="team-info">
+                                <h4>Faraz Nasim Kidwai</h4>
+                                <span class="text-muted">Lead Designer</span>
+                                <div class="team-social mt-3">
+                                    <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-dribbble"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Central Descriptions - Stacked -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <!-- Description 1 -->
+                        <div class="team-description mb-4">
+                            <h5 class="mb-3">About Faraz</h5>
+                            <p>Sarah is a visionary designer with over 8 years of experience in creating stunning user interfaces and memorable brand identities. She specializes in translating complex ideas into intuitive and beautiful designs that enhance user experience.</p>
+                                                    </div>
+
+                        <!-- Description 2 -->
+                        <div class="team-description">
+                            <h5 class="mb-3">About Dania</h5>
+                            <p>Michael is a full-stack developer with a passion for building scalable, high-performance applications and elegant solutions. With 10+ years in software development, he excels at turning complex problems into clean, efficient code.</p>
+                                                    </div>
+                    </div>
+
+                    <!-- Person 2 - Right Side -->
+                    <div class="col-lg-4" data-aos="fade-left" data-aos-delay="100">
+                        <div class="team-person right-person text-center">
+                            <div class="team-img mb-4">
+                                <img src="assets/img/DQ.png" class="img-fluid team-image-cutout" alt="Michael Chen">
+                            </div>
+                            <div class="team-info">
+                                <h4>Dania Qidwai</h4>
+                                <span class="text-muted">Senior Developer</span>
+                                <div class="team-social mt-3">
+                                    <a href="#" class="social-icon"><i class="bi bi-github"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-stack-overflow"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Philosophy -->
+                <div class="row mt-5">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="team-philosophy" data-aos="fade-up">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="philosophy-item">
+                                        <h5><i class="bi bi-lightbulb text-warning me-2"></i>Dania's Philosophy</h5>
+                                        <p>"Good design is as little design as possible. I believe in creating interfaces that are intuitive, accessible, and delightful to use."</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="philosophy-item">
+                                        <h5><i class="bi bi-gear text-info me-2"></i>Faraz's Development Approach</h5>
+                                        <p>"Clean code is not just about making it work, but making it maintainable for years to come. I focus on scalability and performance."</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- End Team Section -->
+
+        <style>
+            .team.section {
+                padding: 80px 0;
+                background: #f8f9fa;
+                position: relative;
+            }
+
+            .team-person {
+                padding: 0;
+                background: transparent;
+                box-shadow: none;
+                height: 100%;
+            }
+
+                .team-person:hover {
+                    transform: none;
+                }
+
+            /* Free-flowing cutout images */
+            .team-img {
+                width: 100%;
+                height: 380px;
+                margin: 0 auto 25px;
+                position: relative;
+                overflow: visible;
+            }
+
+            .team-image-cutout {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 0;
+                border: none;
+                box-shadow: none;
+                transition: all 0.3s ease;
+                position: relative;
+                z-index: 1;
+                /* Create organic, free-flowing shape */
+                clip-path: polygon( 0% 0%, 100% 0%, 100% 85%, 85% 100%, 0% 100% );
+                shape-outside: polygon( 0% 0%, 100% 0%, 100% 85%, 85% 100%, 0% 100% );
+            }
+
+                /* Add subtle shadow to create floating effect */
+                .team-image-cutout::after {
+                    content: '';
+                    position: absolute;
+                    top: 15px;
+                    left: 15px;
+                    right: -15px;
+                    bottom: -15px;
+                    background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(108, 117, 125, 0.1));
+                    z-index: -1;
+                    clip-path: polygon( 0% 0%, 100% 0%, 100% 85%, 85% 100%, 0% 100% );
+                    transition: all 0.3s ease;
+                }
+
+            .team-person:hover .team-image-cutout {
+                transform: translate(-5px, -5px);
+            }
+
+                .team-person:hover .team-image-cutout::after {
+                    top: 20px;
+                    left: 20px;
+                    right: -20px;
+                    bottom: -20px;
+                }
+
+            /* Different cutout shape for right-side image */
+            .right-person .team-image-cutout {
+                clip-path: polygon( 0% 0%, 100% 0%, 100% 100%, 15% 100%, 0% 85% );
+                shape-outside: polygon( 0% 0%, 100% 0%, 100% 100%, 15% 100%, 0% 85% );
+            }
+
+                .right-person .team-image-cutout::after {
+                    left: -15px;
+                    right: 15px;
+                    clip-path: polygon( 0% 0%, 100% 0%, 100% 100%, 15% 100%, 0% 85% );
+                }
+
+            .right-person:hover .team-image-cutout::after {
+                left: -20px;
+                right: 20px;
+            }
+
+            .team-info {
+                padding: 25px 15px;
+                background: white;
+                border-radius: 12px;
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+                margin-top: -40px;
+                position: relative;
+                z-index: 2;
+                max-width: 90%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .left-person .team-info {
+                margin-left: 10%;
+            }
+
+            .right-person .team-info {
+                margin-right: 10%;
+            }
+
+            .team-info h4 {
+                color: #333;
+                font-weight: 700;
+                margin-bottom: 8px;
+                font-size: 1.5rem;
+            }
+
+            .team-info span {
+                color: #6c757d;
+                font-size: 1.1rem;
+                display: block;
+                margin-bottom: 20px;
+            }
+
+            .team-social {
+                display: flex;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .social-icon {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 45px;
+                height: 45px;
+                background: linear-gradient(135deg, #f1f1f1, #e9ecef);
+                border-radius: 50%;
+                color: #333;
+                text-decoration: none;
+                transition: all 0.3s ease;
+                font-size: 1.1rem;
+            }
+
+                .social-icon:hover {
+                    background: linear-gradient(135deg, #007bff, #0056b3);
+                    color: white;
+                    transform: translateY(-3px) scale(1.1);
+                    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+                }
+
+            /* Central Descriptions - Stacked */
+            .team-description {
+                background: white;
+                padding: 30px;
+                border-radius: 12px;
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+                border-left: 5px solid #007bff;
+                margin-bottom: 30px;
+            }
+
+                .team-description:last-child {
+                    border-left-color: #28a745;
+                    margin-bottom: 0;
+                }
+
+                .team-description h5 {
+                    color: #333;
+                    font-weight: 700;
+                    font-size: 1.3rem;
+                    margin-bottom: 15px;
+                    border-bottom: 2px solid #f1f1f1;
+                    padding-bottom: 10px;
+                }
+
+                .team-description p {
+                    color: #666;
+                    line-height: 1.7;
+                    font-size: 1.05rem;
+                    margin-bottom: 20px;
+                }
+
+                .team-description h6 {
+                    color: #555;
+                    font-size: 1rem;
+                    margin-bottom: 12px;
+                    font-weight: 600;
+                }
+
+                .team-description ul {
+                    padding-left: 0;
+                }
+
+                    .team-description ul li {
+                        padding: 8px 0;
+                        color: #666;
+                        font-size: 1rem;
+                        display: flex;
+                        align-items: center;
+                    }
+
+                        .team-description ul li i {
+                            font-size: 1rem;
+                            margin-right: 10px;
+                        }
+
+            /* Team Philosophy */
+            .team-philosophy {
+                background: white;
+                padding: 40px;
+                border-radius: 15px;
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            }
+
+            .philosophy-item {
+                padding: 20px;
+                background: #f8f9fa;
+                border-radius: 10px;
+                height: 100%;
+                transition: transform 0.3s ease;
+            }
+
+                .philosophy-item:hover {
+                    transform: translateY(-5px);
+                }
+
+                .philosophy-item h5 {
+                    color: #333;
+                    font-weight: 600;
+                    margin-bottom: 15px;
+                    display: flex;
+                    align-items: center;
+                }
+
+                .philosophy-item p {
+                    color: #666;
+                    line-height: 1.6;
+                    font-style: italic;
+                    margin: 0;
+                }
+
+            /* Responsive Design */
+            @media (max-width: 992px) {
+                .row.align-items-center {
+                    flex-direction: column;
+                }
+
+                .col-lg-4 {
+                    width: 100%;
+                    margin-bottom: 60px;
+                }
+
+                .team-img {
+                    height: 320px;
+                    max-width: 500px;
+                    margin: 0 auto 25px;
+                }
+
+                .team-info {
+                    max-width: 80%;
+                    margin: -40px auto 0;
+                }
+
+                .left-person .team-info,
+                .right-person .team-info {
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+
+                .team-description {
+                    max-width: 600px;
+                    margin: 0 auto 30px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .team-img {
+                    height: 280px;
+                }
+
+                .team-info {
+                    padding: 20px 15px;
+                    max-width: 85%;
+                }
+
+                .team-description {
+                    padding: 25px 20px;
+                }
+
+                .team-philosophy {
+                    padding: 30px 20px;
+                }
+
+                .philosophy-item {
+                    margin-bottom: 20px;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .team-img {
+                    height: 240px;
+                }
+
+                .team-info h4 {
+                    font-size: 1.3rem;
+                }
+
+                .team-info span {
+                    font-size: 1rem;
+                }
+
+                .team-image-cutout {
+                    clip-path: polygon( 0% 0%, 100% 0%, 100% 90%, 90% 100%, 0% 100% );
+                }
+
+                .right-person .team-image-cutout {
+                    clip-path: polygon( 0% 0%, 100% 0%, 100% 100%, 10% 100%, 0% 90% );
+                }
+            }
+        </style>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <span class="description-title">Contact</span>
+                <h2>Contact Us</h2>
+                <p>If you want to see how we can help you win</p>
+            </div><!-- End Section Title -->
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
+
+                    <div class="col-lg-4">
+                        <div class="info-item d-flex flex-column justify-content-center align-items-center">
+                            <i class="bi bi-geo-alt"></i>
+                            <h3>Address</h3>
+                            <p>IQAC, IUL, Lucknow</p>
+                        </div>
+                    </div><!-- End Info Item -->
+
+                    <div class="col-lg-4">
+                        <div class="info-item d-flex flex-column justify-content-center align-items-center info-item-borders">
+                            <i class="bi bi-telephone"></i>
+                            <h3>Call Us</h3>
+                            <p>+91 8960165237</p>
+                        </div>
+                    </div><!-- End Info Item -->
+
+                    <div class="col-lg-4">
+                        <div class="info-item d-flex flex-column justify-content-center align-items-center">
+                            <i class="bi bi-envelope"></i>
+                            <h3>Email Us</h3>
+                            <p>theqidwais@gmail.com</p>
+                        </div>
+                    </div><!-- End Info Item -->
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScpOQdL_ZjSldQAZIPSLW_vs9R4NmjNI2lk0ph1sx-ugVq2pA/viewform?embedded=true" width="640" height="900" frameborder="0" marginheight="0" marginwidth="0" data-aos="fade-up" data-aos-delay="300">Loading…</iframe>
+
+                </div>
+
+            </div>
+
+        </section><!-- /Contact Section -->
+
+    </main>
+
+    <footer id="footer" class="footer position-relative dark-background">
+        <div class="container">
+            <h3 class="sitename">Qidwais<br></h3>
+           
+            <div class="social-links d-flex justify-content-center">
+                <a href=""><i class="bi bi-twitter-x"></i></a>
+                <a href=""><i class="bi bi-facebook"></i></a>
+                <a href=""><i class="bi bi-instagram"></i></a>
+                <a href=""><i class="bi bi-skype"></i></a>
+                <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+            <div class="container">
+                <div class="copyright">
+                    <span>Copyright</span> <strong class="px-1 sitename">Faraz & Dania</strong> <span>All Rights Reserved</span>
+                </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
